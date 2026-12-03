@@ -1,5 +1,9 @@
 # Castles Falcon
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 <p align="center">
   <img src="./assets/castles-falcon-logo.png" alt="Castles Falcon logo image" />
 </p>
